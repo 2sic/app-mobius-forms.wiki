@@ -1,3 +1,9 @@
+[//]: # "*******************************************************"
+[//]: # "Read this first!!! "
+[//]: # "This text should always be identical in the Wiki/Home and Readme.md"
+[//]: # "So always update it first in the wiki, then copy-paste everything into readme.md"
+[//]: # "*******************************************************"
+
 ## Quick Intro To The jQuery Simple Form app
 This [2sxc][2sxc] app serves 4 core purposes
 
@@ -35,7 +41,7 @@ Now you can use this app as-is, or customize it to be whatever you need it to be
 
 
 
-
+[//]: # "Note: use full http-link, so we can copy/paste this from wiki to readme.md"
 [2sxc]: https://2sxc.org/en/
 [cust-field]: https://github.com/2sic/app-form-jquery-simple/wiki/Customize-Field
 [cust-mail]: https://github.com/2sic/app-form-jquery-simple/wiki/Customize-Mails
