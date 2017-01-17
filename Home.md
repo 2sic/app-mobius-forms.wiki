@@ -1,5 +1,3 @@
-Welcome to the app-form-jquery-simple wiki!
-
 ## Quick Intro To The jQuery Simple Form app
 This [2sxc][2sxc] app serves 3 core purposes
 
@@ -38,9 +36,16 @@ This app is only useful is you use DNN. So assuming you have a DNN installation,
 
 Now you can use this app as-is, or customize it to be whatever you need it to be. 
 
+## Customizing Basic Things
 
+### Add Another Form Fields
+The standard setup saves data in the `ContentSimple` content-type. To add more fields which the user can submit, you must
 
+1. add the new field in the content-type, with the correct data-type (text, number, etc.) - if you have no idea how to do this, best look at this [tutorial](http://2sxc.org/en/Learn/Getting-started-with-creating-stuff/First-Content-Template)
+2. [add the input field][cust-field] in the HTML template for the form, in any way you want to
 
+If you want to use a special field like a drop-down etc. just do it in HTML - again all is explained in the section [customize fields][cust-field]
 
 
 [2sxc]: https://2sxc.org/en/
+[cust-field]: https://github.com/2sic/app-form-jquery-simple/wiki/Customize-Field
