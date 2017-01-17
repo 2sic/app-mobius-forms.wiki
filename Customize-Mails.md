@@ -4,6 +4,14 @@ Check out the razor files in the `email-templates` folder, and you'll see that t
 1. Customize these files as you need them
 2. Create new copies of these files, in case you want different mails for different uses
 
+The default setup already does
+
+1. sends to the site owner and the customer...
+2. using fully templated e-mails based on Razor templates
+3. both subject and body are templateable
+4. you can set a different Reply-To address
+5. you can also CC both the customer and owner mail to more people
+
 ## Create/Use Additional E-Mail Templates
 Just copy the files you want in the `email-templates` folder. To make your form use it, you can:
 
