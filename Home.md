@@ -1,10 +1,10 @@
 ## Quick Intro To The jQuery Simple Form app
-This [2sxc][2sxc] app serves 3 core purposes
+This [2sxc][2sxc] app serves 4 core purposes
 
-1. It can be used to quickly create a contact form in any DNN web site
-2. You can easily customize it to have more input fields, to use it for any other form you need
-3. You can use it to create many forms in your site
-4. You can use it as a starting point to create your own online forms in DNN
+1. create a standard contact form in any DNN web site in 1 minute
+2. easy to customize with more/custom input fields as you need
+3. create many same or different forms in your site
+4. use it as a starting point to create your own online AJAX forms in DNN
 
 ## Already Implemented Features
 Since this is a 2sxc-app, you can customize it to be anything you want! This list just shows what it already does, so you know what you get out-of-the-first-box.
@@ -47,5 +47,19 @@ The standard setup saves data in the `ContentSimple` content-type. To add more f
 If you want to use a special field like a drop-down etc. just do it in HTML - again all is explained in the section [customize fields][cust-field]
 
 
+
+
+### Add Other Validations on a Field
+Just use HTML5 validation or follow the conventions of the ??? jQuery plugin. Read more about it in the [customize fields][cust-field] section.
+
+### Customize E-Mail Templates / Subject
+Read about it in [customize e-mails][cust-mail]
+
+
+
+
+
+
 [2sxc]: https://2sxc.org/en/
 [cust-field]: https://github.com/2sic/app-form-jquery-simple/wiki/Customize-Field
+[cust-mail]: https://github.com/2sic/app-form-jquery-simple/wiki/Customize-Mails

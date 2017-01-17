@@ -18,3 +18,6 @@ This is all just HTML - just create your input-field in html as you would, and t
 ## Changing Required-Validation on a Field
 The JS framework respects the HTML5 attribute `required`, so just change this, that's all you need to do. 
 
+## Using Other Validations
+Easy to do ...
+...todo...
