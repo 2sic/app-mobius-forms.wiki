@@ -15,11 +15,12 @@ This **Mobius Forms** App is an add-on to DNN. It is _the most customizable Form
 The app is built with the [pattern **Don't be DAFT**][daft] (DAFT = Densely Abstract Features for Techies), aka the **Anti-Abstraction** pattern. So customizing it is mostly done using common technologies like HTML and if necessary, jQuery and C#. 
 
 ## Quick Intro To The Mobius Forms App for DNN
-A [DNN App][2sxc] is like a DNN module, just way better :). Since this is a 2sxc-app, you can customize it to be anything you want! This list just shows what it already does, so you know what you get out-of-the-first-box.
+A [DNN App][2sxc] is like a DNN module, just way better :). Since this is an open-code/open-source 2sxc-app, you can customize it to be anything you want! This list just shows what it already does, so you know what you get out-of-the-first-box.
 
 1. Pre-Built Forms for use or learning
     1. Basic contact form with _Subject, Message, Name, E-Mail_
     1. A support-request form with a dropdown-example
+    1. An example with JS show/hide logic and saving raw JSON-data
 1. **AJAX**, so no page reloads for validation, sending or messages
 1. **Recaptcha** (optional) validation on client and server
 2. data is saved, together with the _Timestamp_, _SenderIP_, optionaly generated _Title_ or even raw JSON-data

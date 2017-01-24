@@ -13,6 +13,7 @@ The standard setup saves data in the `ContentSimple` content-type. To add more f
 
 1. add the new field in the content-type, with the correct data-type (text, number, etc.) - if you have no idea how to do this, best look at this [tutorial](http://2sxc.org/en/Learn/Getting-started-with-creating-stuff/First-Content-Template)
 2. [add the input field][cust-field] in the HTML template for the form, in any way you want to
+3. If you want to translate the field-label, use App-Resources (check out how the other fields are done)
 
 If you want to use a special field like a drop-down etc. just do it in HTML - see below. 
 
