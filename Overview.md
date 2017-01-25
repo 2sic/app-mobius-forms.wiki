@@ -15,7 +15,7 @@ These are the parts, just so you have an overview:
 1. Export of submissions - currently handled by default 2sxc export
 1. Configurations of all this
     1. Global settings like default sender-mail, Recaptcha key, etc. - handled in App Settings
-    1. What Happens On Submit-configurations, stored in a `SubmissionType` (see more below). 
+    1. What Happens On Submit-configurations, stored in a `SubmitType` (see more below). 
     
 ## Understanding Forms Configuration By Default
 Basically you can connect your forms, save/send-webapis and mail-templates any how you want. To save time though, you could stick to the default setup we have in place, which works as follows:
@@ -25,7 +25,7 @@ Basically you can connect your forms, save/send-webapis and mail-templates any h
 3. The default _list-items_ button opens the list-dialog for a specified _content-type_ and passes a filter for "ModuleId = current module-id"
 
 ## Configuring Which Parts Go Together
-Keeping this all together (in the default setup) is a configuration-item called `SubmissionType`. This keeps track of:
+Keeping this all together (in the default setup) is a configuration-item called `SubmitType`. This keeps track of:
 
 1. Which content-type should be created
 2. The file name of the customer-mail templates
@@ -34,7 +34,7 @@ Keeping this all together (in the default setup) is a configuration-item called 
 
 _Note that there is a default SubmitType configured in the App Settings. If the default WebApi is called and it doesn't find any special configuration, it uses the one in App Settings._
 
-Note that you don't have to use this `SubmissionType` if you have your own WebApi and just want to save all the settings into your code, like the mail-file names. This is just how we like it, but you're free to do it differently. 
+Note that you don't have to use this `SubmitType` if you have your own WebApi and just want to save all the settings into your code, like the mail-file names. This is just how we like it, but you're free to do it differently. 
 
 ## Telling a Form Which Configuration To Use
 Again you can do everything differently, but here's how we recommend the setup. 
@@ -46,7 +46,7 @@ _Note that this is handled in the Presentation, because it won't be changed in 9
 Whenever you create a new form, we recommend that you also use the `FormInstanceConfiguration` and the `SubmitTypePicker` to configure it. You can create your own config concepts, but then you will usually also need to create a [custom WebApi](Customize-WebApi) or something similar, which would use the settings you added.
 
 ## Configuration - Defaults and Overrides
-There are 3 places a `SubmissionType` can be set: 
+There are 3 places a `SubmitType` can be set: 
 * At instance-level (like per-module)
 * if it's not set, it uses the default of Template-Configuration of that instance - in the Default Item of the **Presentation**
 * and if it doesn't have that, it uses the default set in the App-Settings 
