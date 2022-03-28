@@ -49,12 +49,6 @@ This app is only useful is you use DNN. So assuming you have a DNN installation,
 
 
 
-## Credits
-The icon was built using the CC icon [_optical illusion by pedro baños cancer_ from the Noun Project](https://thenounproject.com/term/mobius-strip/182380/)
-
-
-
-
 [//]: # "Note: use full http-link, so we can copy/paste this from wiki to readme.md"
 [2sxc]: https://2sxc.org/en/
 [cust-field]: https://github.com/2sic/app-form-jquery-simple/wiki/Customize-Field
