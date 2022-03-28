@@ -19,4 +19,4 @@ Steps to translate
 2. Go to the App-tab
 3. Go to the Configure Resources
 4. Add fields as you need them
-5. In the template, use `@App.Resources.YourNameHere` etc.
+5. In the template, use `@Resources.YourNameHere` etc.
