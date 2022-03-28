@@ -4,7 +4,7 @@
 [//]: # "So always update it first in the wiki, then copy-paste everything into readme.md"
 [//]: # "*******************************************************"
 
-<img src="https://github.com/2sic/app-mobius-forms/wiki/assets/app-icon.png" width="250" align="right">
+<img src="https://raw.githubusercontent.com/2sic/app-mobius-forms/master/app-icon.png" width="250" align="right">
 ## The Mobius Forms App
 This **Mobius Forms** App is an add-on to DNN. It is _the most customizable Form extension_ in the DNN ecosystem. This means that it
 
@@ -12,7 +12,7 @@ This **Mobius Forms** App is an add-on to DNN. It is _the most customizable Form
 2. can be modified to be any other form you need
 4. can be used as a starting point for your own AJAX forms in DNN
 
-The app is built with the [pattern **Don't be DAFT**][daft] (DAFT = Densely Abstract Features for Techies), aka the **Anti-Abstraction** pattern. So customizing it is mostly done using common technologies like HTML and if necessary, jQuery and C#. 
+The app is built with the [pattern **Don't be DAFT**][daft] (DAFT = Densely Abstract Features for Techies), aka the **Anti-Abstraction** pattern. So customizing it is mostly done using common technologies like HTML, js and if necessary and C#. 
 
 ## Quick Intro To The Mobius Forms App for DNN
 A [DNN App][2sxc] is like a DNN module, just way better :). Since this is an open-code/open-source 2sxc-app, you can customize it to be anything you want! This list just shows what it already does, so you know what you get out-of-the-first-box.
@@ -26,7 +26,7 @@ A [DNN App][2sxc] is like a DNN module, just way better :). Since this is an ope
 2. data is saved, together with the _Timestamp_, _SenderIP_, optionaly generated _Title_ or even raw JSON-data
 3. sends [various e-mails][cust-mail], which are **razor-templateable** and has **Reply-To** and **CC** options
 4. **multi-language** labels and messages, already translated into English and German/Deutsch
-6. field validation uses [html5 and jQueryValidation][jqval] and works with multiple forms on the same page
+6. field validation uses HTML5 and [PristineJS][pristinejs] and works with multiple forms on the same page
 7. you can easily **review / manage / filter** the submitted items in a table-view
 8. **export all submissions** into an Excel-compatible XML format
 1. **open code C# WebApi** easy to customize if you ever need to
@@ -59,8 +59,8 @@ The icon was built using the CC icon [_optical illusion by pedro baños cancer_ 
 [2sxc]: https://2sxc.org/en/
 [cust-field]: https://github.com/2sic/app-form-jquery-simple/wiki/Customize-Field
 [cust-mail]: https://github.com/2sic/app-form-jquery-simple/wiki/Customize-Mails
-[jqval]: https://jqueryvalidation.org/
 [add-forms]: https://github.com/2sic/app-form-jquery-simple/wiki/Add-Forms
+[pristinejs]: https://github.com/sha256/Pristine
 [translate]: https://github.com/2sic/app-form-jquery-simple/wiki/Translate
 [cust-webapi]: https://github.com/2sic/app-form-jquery-simple/wiki/Customize-WebApi
 [daft]: http://2sxc.org/en/blog/post/the-dont-be-daft-pattern-densely-abstract-features-for-techies
